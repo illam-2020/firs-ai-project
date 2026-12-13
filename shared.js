@@ -7,10 +7,10 @@
  */
 
 const CLOUD = {
-  url: "",        // e.g. "https://abcdefgh.supabase.co"
-  key: "",        // the project's public "anon" key
+  url: "https://qipjdmsscbdleppyeoaz.supabase.co", // Supabase project URL
+  key: "sb_publishable_eyNlU8P-dP_2KtGfzJA6cQ__hmh6YaJ", // publishable (public) key
   table: "shared_links",
-  id: "main",     // the single row we read/write
+  id: "main", // the single row we read/write
 };
 
 const READY = Boolean(CLOUD.url && CLOUD.key) && !/YOUR_|example/i.test(CLOUD.url + CLOUD.key);
